@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS3 Demo</title>
+
+    <style>
+        /* Global Styles */
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(to right, #4facfe, #00f2fe);
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #222;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 2em;
+            letter-spacing: 2px;
+        }
+
+        /* Navigation */
+        nav {
+            background: #444;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #00f2fe;
+        }
+
+        /* Container */
+        .container {
+            padding: 30px;
+        }
+
+        /* Card Design */
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px 0;
+            border: 2px solid #ddd;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+        }
+
+        /* Button */
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #4facfe;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .btn:hover {
+            background: #00c6ff;
+        }
+
+        /* Text Styling */
+        .highlight {
+            color: #ff4b5c;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    CSS3 Styling Demo
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+    
+    <div class="card">
+        <h2>Welcome</h2>
+        <p>This is an example of <span class="highlight">HTML + CSS3 styling</span>.</p>
+        <button class="btn">Click Me</button>
+    </div>
+
+    <div class="card">
+        <h2>Features Used</h2>
+        <ul>
+            <li>Gradient Background</li>
+            <li>Custom Fonts</li>
+            <li>Rounded Borders</li>
+            <li>Box Shadow</li>
+            <li>Hover Effects</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 CSS Demo Page
+</footer>
+
+</body>
+</html>
